@@ -59,13 +59,9 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 # 静态优选域名池（可用 EDGE_HOSTS 整体覆盖）
 DEFAULT_EDGE_HOSTS = [
     "saas.sin.fan:443",
- "fn.130519.xyz:443",
  "cf.nyanya.moe:443",
- "www.dentoncounty.gov:443",
-"www.blibli.com:443",
+"172.64.229.140:443",
 "serviceshub.samsclub.com:443",
-"www.broadcom.com:443",
-"www.sloomb.com:443",
 "www.shopify.com:443",
 ]
 
